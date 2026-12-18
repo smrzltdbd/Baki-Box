@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BakiBox</string>
+    <string name="title_activity_main">BakiBox</string>
+    <string name="widget_name">BakiBox balance</string>
+    <string name="package_name">com.bakibox.app</string>
+    <string name="custom_url_scheme">com.bakibox.app</string>
+</resources>

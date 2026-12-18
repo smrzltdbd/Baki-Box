@@ -1,0 +1,14 @@
+{
+  "name": "BakiBox — Digital Baki & Installment Reminder",
+  "short_name": "BakiBox",
+  "description": "Digital baki and installment reminders for Bangladesh.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#f5f6f8",
+  "icons": [
+    { "src": "assets/bakibox-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/bakibox-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

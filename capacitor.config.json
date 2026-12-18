@@ -1,0 +1,9 @@
+{
+  "appId": "com.bakibox.app",
+  "appName": "BakiBox",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false
+  }
+}
